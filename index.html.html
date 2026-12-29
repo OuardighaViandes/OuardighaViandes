@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ouardigha Viandes — Abattoir Industriel & Distribution</title>
+  <meta name="description" content="Ouardigha Viandes à Khouribga : abattage certifié ONSSA et halal, découpe, viande hachée et logistique frigorifique." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="#accueil" class="brand">
+        <img src="images/logo.png" alt="Logo Ouardigha Viandes" class="logo" />
+        <span>Ouardigha Viandes</span>
+      </a>
+      <nav class="menu">
+        <a href="#apropos">À propos</a>
+        <a href="#services">Services</a>
+        <a href="#process">Traçabilité</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-primary">Demander un devis</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">Khouribga, Maroc • Depuis 2010</span>
+          <h1>Viandes halal certifiées, traçabilité complète et chaîne du froid maîtrisée.</h1>
+          <p>
+            Abattoir industriel et distribution au service des particuliers, professionnels (CHR, supermarchés)
+            et institutions publiques (hôpitaux, écoles).
+          </p>
+          <div class="actions">
+            <a href="#services" class="btn btn-primary">Découvrir nos services</a>
+            <a href="#process" class="btn btn-outline">Comment nous travaillons</a>
+          </div>
+          <div class="kpis">
+            <div class="kpi"><strong>2010</strong><span>Année de création</span></div>
+            <div class="kpi"><strong>30 000 kg</strong><span>Capacité / jour</span></div>
+            <div class="kpi"><strong>20–25</strong><span>Collaborateurs</span></div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="images/usine.jpg" alt="Site industriel Ouardigha Viandes à Khouribga" />
+        </div>
+      </div>
+    </section>
+
+    <section id="apropos" class="section">
+      <div class="container">
+        <h2>À propos de Ouardigha Viandes</h2>
+        <p class="lead">
+          Nous assurons l’abattage, la découpe, la production de viande hachée ainsi que la commercialisation
+          et la distribution de veau, bœuf, mouton et viande caprine.
+        </p>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Sécurité sanitaire</h3>
+            <p>Viandes traçables, inspectées par les services vétérinaires et conformes aux standards ONSSA et halal.</p>
+          </article>
+          <article class="card">
+            <h3>Économie locale</h3>
+            <p>Soutien aux éleveurs locaux, création d’emplois à Khouribga et approvisionnement des hôpitaux et écoles.</p>
+          </article>
+          <article class="card">
+            <h3>Partenariats solides</h3>
+            <p>Éleveurs locaux, fournisseurs au Brésil et en Roumanie, laboratoires vétérinaires, emballage et distributeurs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <h2>Produits &amp; Services</h2>
+        <div class="grid-3">
+          <article class="card">
+            <h3>1. Élevage &amp; Abattage</h3>
+            <p>Abattage certifié (ONSSA et normes halal) avec traçabilité complète pour garantir hygiène et fraîcheur.</p>
+          </article>
+          <article class="card">
+            <h3>2. Viandes Rouges &amp; Transformation</h3>
+            <p>Carcasses et demi-carcasses en gros, découpe, désossage, conditionnement et viande hachée.</p>
+          </article>
+          <article class="card">
+            <h3>3. Logistique Frigorifique</h3>
+            <p>Flotte de camions frigorifiques certifiée ONSSA assurant la chaîne du froid jusqu’au client.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section">
+      <div class="container process-grid">
+        <div>
+          <h2>Comment nous travaillons</h2>
+          <ol class="steps">
+            <li>Réception et inspection des animaux (bovins, ovins, caprins — locaux et importés).</li>
+            <li>Abattage halal et habillage.</li>
+            <li>Inspection post-mortem, pesage et étiquetage.</li>
+            <li>Refroidissement et stockage frigorifique.</li>
+            <li>Livraison réfrigérée.</li>
+          </ol>
+        </div>
+        <div class="process-media">
+          <img src="images/chambre-froide.jpg" alt="Chambre froide et carcasses Ouardigha Viandes" />
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container contact-box">
+        <div>
+          <h2>Contact &amp; Devis</h2>
+          <p>Pour vos commandes en gros, appels d’offres institutionnels ou demandes d’information.</p>
+          <p><strong>Localisation :</strong> Khouribga, Maroc</p>
+          <p><strong>Marchés servis :</strong> Particuliers, clients commerciaux, hôpitaux et écoles</p>
+        </div>
+        <form class="form" onsubmit="event.preventDefault(); alert('Merci, votre demande a bien été notée.');">
+          <label>
+            Nom / Société
+            <input type="text" required placeholder="Ex. Clinique / Supermarché" />
+          </label>
+          <label>
+            Téléphone ou Email
+            <input type="text" required placeholder="+212 6..." />
+          </label>
+          <label>
+            Besoin (volume, découpe, livraison)
+            <textarea rows="3" required placeholder="Ex. Bœuf désossé, livraison Khouribga..."></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Envoyer la demande</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Ouardigha Viandes — Khouribga, Maroc</span>
+      <a href="#accueil">Haut de page</a>
+    </div>
+  </footer>
+</body>
+</html>
